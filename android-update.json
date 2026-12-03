@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 48,
+  "code": 49,
   "name": "3.0",
-  "notes": "Settings now shows your installed build and lets you check for updates on demand.",
-  "apk": "Pokedot-Android-48.apk",
+  "notes": "Start over from inside any open puzzle without resetting your other progress.",
+  "apk": "Pokedot-Android-49.apk",
   "bytes": 3102311,
-  "sha256": "d3834b94ece07f5fa3f75df2034fa839aad260d64ad029034b6914e870c91fb1"
+  "sha256": "0d28045ddf1e07a33db850d6ca37526a8168782c2a1246b305db150f2befb037"
 }
