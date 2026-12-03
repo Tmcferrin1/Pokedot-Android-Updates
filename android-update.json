@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 54,
+  "code": 62,
   "name": "3.0",
-  "notes": "Smaller, less tedious puzzles across every mode with high-detail finished art and roomier benches on larger boards.",
-  "apk": "Pokedot-Android-54.apk",
-  "bytes": 6338408,
-  "sha256": "f4a5d0fade1ffaea9ec0f6fe0c8e15f78404488c9fcea360b825e818b6cda52c"
+  "notes": "Offline artwork, local-only progress, and manual signed update checks. No account or connection needed to play.",
+  "apk": "Pokedot-Android-62.apk",
+  "bytes": 9679244,
+  "sha256": "a99006e2f33ebac0086d889fe1c8378f753ecd30b88df5fd595fe7f3c5138095"
 }
