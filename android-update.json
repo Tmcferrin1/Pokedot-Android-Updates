@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 50,
+  "code": 54,
   "name": "3.0",
-  "notes": "Clearer glowing match outlines plus two new radio tracks: Kanto Route 1 and Hoenn Route 119.",
-  "apk": "Pokedot-Android-50.apk",
-  "bytes": 6334229,
-  "sha256": "09c3a5b5dbc4d3adace2326cec959f7e5cbedfab87b8f9dbdb62dc07dcb47a00"
+  "notes": "Smaller, less tedious puzzles across every mode with high-detail finished art and roomier benches on larger boards.",
+  "apk": "Pokedot-Android-54.apk",
+  "bytes": 6338408,
+  "sha256": "f4a5d0fade1ffaea9ec0f6fe0c8e15f78404488c9fcea360b825e818b6cda52c"
 }
