@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 49,
+  "code": 50,
   "name": "3.0",
-  "notes": "Start over from inside any open puzzle without resetting your other progress.",
-  "apk": "Pokedot-Android-49.apk",
-  "bytes": 3102311,
-  "sha256": "0d28045ddf1e07a33db850d6ca37526a8168782c2a1246b305db150f2befb037"
+  "notes": "Clearer glowing match outlines plus two new radio tracks: Kanto Route 1 and Hoenn Route 119.",
+  "apk": "Pokedot-Android-50.apk",
+  "bytes": 6334229,
+  "sha256": "09c3a5b5dbc4d3adace2326cec959f7e5cbedfab87b8f9dbdb62dc07dcb47a00"
 }
