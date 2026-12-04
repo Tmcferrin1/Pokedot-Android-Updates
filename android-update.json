@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 67,
+  "code": 68,
   "name": "3.0",
-  "notes": "Hoenn and Sinnoh join the offline radio. Regional tracks lead, with occasional shared themes and unlocked-region guests.",
-  "apk": "Pokedot-Android-67.apk",
-  "bytes": 22304964,
-  "sha256": "e7413f377bda2b59e01726ee576c58d87af5996d90ea279f3b0d70b4723b83df"
+  "notes": "The offline radio adds Unova and Kalos, plus a touch-friendly player, unlocked-region playlists and Auto.",
+  "apk": "Pokedot-Android-68.apk",
+  "bytes": 24509359,
+  "sha256": "e0b46a0e8232e76f376aa9dfc6ea3f5e6dbc75c5f0bd3c757556ea98fbb17efb"
 }
