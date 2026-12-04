@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 62,
+  "code": 63,
   "name": "3.0",
-  "notes": "Offline artwork, local-only progress, and manual signed update checks. No account or connection needed to play.",
-  "apk": "Pokedot-Android-62.apk",
+  "notes": "December gifts: six power-ups each regular day and a 25-power-up Christmas Day bundle. No sign-in required.",
+  "apk": "Pokedot-Android-63.apk",
   "bytes": 9679244,
-  "sha256": "a99006e2f33ebac0086d889fe1c8378f753ecd30b88df5fd595fe7f3c5138095"
+  "sha256": "d43330cac38073415f44d58dd92840b5757582a7dc934d6fc7356755b4068c71"
 }
