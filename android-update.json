@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 70,
+  "code": 71,
   "name": "3.0",
-  "notes": "Paldea completes the offline radio: 36 lo-fi tracks, four for every generation, with region playlists and Auto.",
-  "apk": "Pokedot-Android-70.apk",
-  "bytes": 25477110,
-  "sha256": "7129084a3cc9078eb375a7f3ceb215a66f21918034c5f568bb028b63a303a9cc"
+  "notes": "Bigger animated Home, three regional Gallery favorites, and a full December Christmas event with holiday gifts.",
+  "apk": "Pokedot-Android-71.apk",
+  "bytes": 25505941,
+  "sha256": "9bb7836151a71b59aae1222fd88aa8b20b8b2e44ead14677931676ce31058c5e"
 }
