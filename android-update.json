@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 65,
+  "code": 66,
   "name": "3.0",
-  "notes": "Polished weather scenes with distinct rain, snow, wind, hail and nighttime effects. Offline play and saves are unchanged.",
-  "apk": "Pokedot-Android-65.apk",
-  "bytes": 9716852,
-  "sha256": "c3e6861fe0f9bb4b5f81e1dc1130c3f808611bae8aa1cb5169b9d7a60ba6f2ab"
+  "notes": "The radio now has four cozy tracks each for Kanto and Johto, plus Hoenn Route 119. All radio tracks play offline.",
+  "apk": "Pokedot-Android-66.apk",
+  "bytes": 15230529,
+  "sha256": "899de176827262ff7a4b4c5ef4b9df9d41d52447073baa89f6fc5a926a317250"
 }
