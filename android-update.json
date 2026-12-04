@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 63,
+  "code": 64,
   "name": "3.0",
-  "notes": "December gifts: six power-ups each regular day and a 25-power-up Christmas Day bundle. No sign-in required.",
-  "apk": "Pokedot-Android-63.apk",
-  "bytes": 9679244,
-  "sha256": "d43330cac38073415f44d58dd92840b5757582a7dc934d6fc7356755b4068c71"
+  "notes": "New holiday Home scenes and short gift events. Optional U.S. local forecast in Fahrenheit, with an offline fallback.",
+  "apk": "Pokedot-Android-64.apk",
+  "bytes": 9716852,
+  "sha256": "18a877a6434c5896655ce12580afc94029d7a191d16c1c02e561a5dfbed19cdb"
 }
