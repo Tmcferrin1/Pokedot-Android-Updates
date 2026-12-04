@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 64,
+  "code": 65,
   "name": "3.0",
-  "notes": "New holiday Home scenes and short gift events. Optional U.S. local forecast in Fahrenheit, with an offline fallback.",
-  "apk": "Pokedot-Android-64.apk",
+  "notes": "Polished weather scenes with distinct rain, snow, wind, hail and nighttime effects. Offline play and saves are unchanged.",
+  "apk": "Pokedot-Android-65.apk",
   "bytes": 9716852,
-  "sha256": "18a877a6434c5896655ce12580afc94029d7a191d16c1c02e561a5dfbed19cdb"
+  "sha256": "c3e6861fe0f9bb4b5f81e1dc1130c3f808611bae8aa1cb5169b9d7a60ba6f2ab"
 }
