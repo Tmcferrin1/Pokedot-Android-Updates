@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 68,
+  "code": 69,
   "name": "3.0",
-  "notes": "The offline radio adds Unova and Kalos, plus a touch-friendly player, unlocked-region playlists and Auto.",
-  "apk": "Pokedot-Android-68.apk",
-  "bytes": 24509359,
-  "sha256": "e0b46a0e8232e76f376aa9dfc6ea3f5e6dbc75c5f0bd3c757556ea98fbb17efb"
+  "notes": "Alola and Galar join the offline radio. Discover four tracks per unlocked region in Tune.",
+  "apk": "Pokedot-Android-69.apk",
+  "bytes": 25464453,
+  "sha256": "da5d76f4fb1f96d801a4c1e29f1b72e0d997049b2d7ccf033a6cf824e0b768a1"
 }
