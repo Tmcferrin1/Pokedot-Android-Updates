@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 66,
+  "code": 67,
   "name": "3.0",
-  "notes": "The radio now has four cozy tracks each for Kanto and Johto, plus Hoenn Route 119. All radio tracks play offline.",
-  "apk": "Pokedot-Android-66.apk",
-  "bytes": 15230529,
-  "sha256": "899de176827262ff7a4b4c5ef4b9df9d41d52447073baa89f6fc5a926a317250"
+  "notes": "Hoenn and Sinnoh join the offline radio. Regional tracks lead, with occasional shared themes and unlocked-region guests.",
+  "apk": "Pokedot-Android-67.apk",
+  "bytes": 22304964,
+  "sha256": "e7413f377bda2b59e01726ee576c58d87af5996d90ea279f3b0d70b4723b83df"
 }
