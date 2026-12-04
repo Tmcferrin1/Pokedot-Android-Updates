@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 69,
+  "code": 70,
   "name": "3.0",
-  "notes": "Alola and Galar join the offline radio. Discover four tracks per unlocked region in Tune.",
-  "apk": "Pokedot-Android-69.apk",
-  "bytes": 25464453,
-  "sha256": "da5d76f4fb1f96d801a4c1e29f1b72e0d997049b2d7ccf033a6cf824e0b768a1"
+  "notes": "Paldea completes the offline radio: 36 lo-fi tracks, four for every generation, with region playlists and Auto.",
+  "apk": "Pokedot-Android-70.apk",
+  "bytes": 25477110,
+  "sha256": "7129084a3cc9078eb375a7f3ceb215a66f21918034c5f568bb028b63a303a9cc"
 }
