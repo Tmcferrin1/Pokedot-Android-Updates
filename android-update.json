@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 77,
+  "code": 78,
   "name": "3.0",
-  "notes": "A regional Classic-to-Shiny progression ladder, preserved existing unlocks, and a new in-game guide. Random Shiny discoveries stay separate.",
-  "apk": "Pokedot-Android-77.apk",
+  "notes": "Locked mural goals now lead to a playable puzzle or explain what unlocks its region. Existing progress and artwork are preserved.",
+  "apk": "Pokedot-Android-78.apk",
   "bytes": 25510037,
-  "sha256": "f167744803a01644a2fabbb801798a08f82d9454540004225b864137fb458566"
+  "sha256": "7050f4c65f25f5520822062927f16637c318d2556bb76a3f277513e54d42a1c7"
 }
