@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 76,
+  "code": 77,
   "name": "3.0",
-  "notes": "Eligible Shiny discoveries are random and stay on Home until finished. Includes clearer mural locks, sharper art and grouped bench gems.",
-  "apk": "Pokedot-Android-76.apk",
-  "bytes": 25505941,
-  "sha256": "43b3f90072f728110561e91af98e12c332dbbedec1b317e83ac9f49abd9e4e7f"
+  "notes": "A regional Classic-to-Shiny progression ladder, preserved existing unlocks, and a new in-game guide. Random Shiny discoveries stay separate.",
+  "apk": "Pokedot-Android-77.apk",
+  "bytes": 25510037,
+  "sha256": "f167744803a01644a2fabbb801798a08f82d9454540004225b864137fb458566"
 }
