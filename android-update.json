@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 78,
+  "code": 79,
   "name": "3.0",
-  "notes": "Locked mural goals now lead to a playable puzzle or explain what unlocks its region. Existing progress and artwork are preserved.",
-  "apk": "Pokedot-Android-78.apk",
-  "bytes": 25510037,
-  "sha256": "7050f4c65f25f5520822062927f16637c318d2556bb76a3f277513e54d42a1c7"
+  "notes": "Faceted play gems and clearer empty sockets fit the puzzle grid. Saved progress, puzzle rules, and finished art are unchanged.",
+  "apk": "Pokedot-Android-79.apk",
+  "bytes": 25514133,
+  "sha256": "2765ff65f934d3ced2e4f2cccdcfb98273f4cf250a231827ff063b51115f96c4"
 }
