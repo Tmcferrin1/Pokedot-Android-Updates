@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 72,
+  "code": 73,
   "name": "3.0",
-  "notes": "Move gems directly. Groups fill the selected patch first; matched colors sharpen without white rings.",
-  "apk": "Pokedot-Android-72.apk",
+  "notes": "Correctly placed gems now become flat artwork immediately, with no circles. Existing puzzle saves stay intact.",
+  "apk": "Pokedot-Android-73.apk",
   "bytes": 25505941,
-  "sha256": "653514a4f6019f251d71dfdf04dddb91c78d396b482ac3f89da1b8719d3e2db0"
+  "sha256": "6e15938b853e986a8dabb114f082d42dca6afdfd708669c6f7bbc5954323df02"
 }
