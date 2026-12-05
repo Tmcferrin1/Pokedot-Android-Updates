@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 74,
+  "code": 75,
   "name": "3.0",
-  "notes": "Sharper artwork while you play, automatic bench color groups, and clearer mural lock labels. Existing puzzle saves stay intact.",
-  "apk": "Pokedot-Android-74.apk",
+  "notes": "Separate Home resumes for saved puzzles, clearer mural locks, and a Shiny next button when you find one. Sharper art and bench grouping included.",
+  "apk": "Pokedot-Android-75.apk",
   "bytes": 25505941,
-  "sha256": "e9e7d14cbfaa5bef0b461d950974ef087bdaccc1037ee706c501efb9e4c8f40b"
+  "sha256": "e9ae18ef747c8ea9443e3c6c87e1b74b7eaa492860ff41e8c7e94207088140a3"
 }
