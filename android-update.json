@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 73,
+  "code": 74,
   "name": "3.0",
-  "notes": "Correctly placed gems now become flat artwork immediately, with no circles. Existing puzzle saves stay intact.",
-  "apk": "Pokedot-Android-73.apk",
+  "notes": "Sharper artwork while you play, automatic bench color groups, and clearer mural lock labels. Existing puzzle saves stay intact.",
+  "apk": "Pokedot-Android-74.apk",
   "bytes": 25505941,
-  "sha256": "6e15938b853e986a8dabb114f082d42dca6afdfd708669c6f7bbc5954323df02"
+  "sha256": "e9e7d14cbfaa5bef0b461d950974ef087bdaccc1037ee706c501efb9e4c8f40b"
 }
