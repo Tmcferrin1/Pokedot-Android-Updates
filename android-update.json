@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "appId": "com.pokedot.game.preview",
-  "code": 75,
+  "code": 76,
   "name": "3.0",
-  "notes": "Separate Home resumes for saved puzzles, clearer mural locks, and a Shiny next button when you find one. Sharper art and bench grouping included.",
-  "apk": "Pokedot-Android-75.apk",
+  "notes": "Eligible Shiny discoveries are random and stay on Home until finished. Includes clearer mural locks, sharper art and grouped bench gems.",
+  "apk": "Pokedot-Android-76.apk",
   "bytes": 25505941,
-  "sha256": "e9ae18ef747c8ea9443e3c6c87e1b74b7eaa492860ff41e8c7e94207088140a3"
+  "sha256": "43b3f90072f728110561e91af98e12c332dbbedec1b317e83ac9f49abd9e4e7f"
 }
